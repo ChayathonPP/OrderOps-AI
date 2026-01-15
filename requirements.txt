@@ -1,0 +1,8 @@
+langgraph
+langchain
+langchain-openai
+langchain-community
+streamlit
+qdrant-client
+python-dotenv
+tiktoken

@@ -1,0 +1,22 @@
+# LMWN Refund Policy
+
+## Overview
+This document outlines the refund policy for orders placed through the LMWN platform.
+
+## Eligibility for Refund
+1. **Missing Items**: If an item is missing from your order, you are eligible for a refund of that specific item.
+2. **Wrong Item Delivered**: If you received an incorrect dish, you are eligible for a full refund of that item.
+3. **Food Quality Issues**:
+    - **Spoiled/Rotten**: Eligible for full refund. Photo evidence required.
+    - **Spilled/Damaged Packaging**: Eligible for partial or full refund depending on severity. Photo evidence required.
+4. **Late Delivery**:
+    - Deliveries delayed by more than 45 minutes *beyond the original ETA* are eligible for a 50 THB coupon or partial refund.
+    - Weather conditions and traffic accidents are considered force majeure and may inhibit strictly monetary refunds, but coupons may be issued.
+
+## Non-Refundable Scenarios
+- **Taste Preference**: We do not issue refunds if you simply do not like the taste of the food.
+- **Change of Mind**: Orders cannot be cancelled or refunded once the restaurant has started cooking (Status: "Cooking").
+- **Customer Unreachable**: If the rider attempts to deliver and cannot reach the customer for 10 minutes, the order is considered delivered and no refund will be issued.
+
+## High Value Refunds
+- Any refund request exceeding **500 THB** requires manual approval from a Customer Support Manager. The AI agent cannot process these automatically.
